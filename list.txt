@@ -1,2 +1,6 @@
 *.plausible.io
 plausible.io
+*.posthog.com
+posthog.com
+*.umami.is
+umami.is
